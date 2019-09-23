@@ -42,10 +42,10 @@ final修饰的类属性和变量属性必须要进行显示初始化赋值。另
 类在第一次加载的时候，进行静态域的初始化。
 
 private,protected,public,default:
-public:都能使用
-protected：实例化对象后，本包内的都能使用，其余的包实例化后无法使用。在其余包内继承后，可以使用。
-default:只能在本包内使用，其余包继承了也不能访问。
-private：只能本类内调用。
+public:对所有可见
+protected：对本包和所有子类可见
+default:对本包可见
+private：对本类可见
 
 多态的特点：
 编译时首先加载基类，然后加载派生类。
